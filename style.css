@@ -57,3 +57,16 @@ dt{border:0;padding-bottom:0}
 .js nav.open{display:flex}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.topbar,.btn{display:none}.js .bar i::after{width:var(--w)}}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tags span{padding:4px 16px;border:1px solid #ffffff44;border-radius:99px;font-size:.88em}
+.lead{font-size:1.3em;max-width:40em;margin:0 0 28px;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cards.four{grid-template-columns:repeat(4,1fr)}
+.cards article{padding:28px;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.cards article:hover{transform:translateY(-5px);border-color:var(--blue)}
+.cards small{font-weight:800;color:var(--led)}
+.cards h3{margin:14px 0 8px}
+.cards p{margin:0;color:var(--soft)}
+@media(max-width:1000px){.cards.four{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.cards,.cards.four{grid-template-columns:1fr}}
+.cards a{color:var(--blue);overflow-wrap:anywhere;font-size:.9em}
